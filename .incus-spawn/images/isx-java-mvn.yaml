@@ -1,4 +1,4 @@
-name: tpl-quarkus-postquantum
+name: tpl-quarkus-development
 description: Quarkus development
 parent: tpl-agent 
 packages:
@@ -6,6 +6,5 @@ packages:
 tools:
   - maven-3
 repos:
-  - url: https://github.com/lordofthejars/quarkus-postquantum.git
-    path: ~/quarkus-postquantum
-    prime: mvn -B dependency:go-offline
+  - url: https://github.com/lordofthejars/hello-world-quarkus-isx.git 
+    path: ~/hello-world-quarkus-isx
