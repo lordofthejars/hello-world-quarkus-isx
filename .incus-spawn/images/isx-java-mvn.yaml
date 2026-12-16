@@ -1,0 +1,11 @@
+name: tpl-quarkus-postquantum
+description: Quarkus development
+parent: tpl-agent 
+packages:
+  - java-25-openjdk-devel
+tools:
+  - maven-3
+repos:
+  - url: https://github.com/lordofthejars/quarkus-postquantum.git
+    path: ~/quarkus-postquantum
+    prime: mvn -B dependency:go-offline
